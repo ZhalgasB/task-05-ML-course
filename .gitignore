@@ -1,5 +1,6 @@
 .DS_Store
 .venv/
+.bissenbai_task5/
 .*_ML_task_5/
 .ipynb_checkpoints/
 __pycache__/
